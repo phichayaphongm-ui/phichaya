@@ -64,6 +64,8 @@ export function PhrlearnBanner() {
                 key={img.src}
                 src={img.src}
                 alt={img.alt}
+                loading="lazy"
+                decoding="async"
                 className={`w-full h-auto object-contain transition-opacity duration-700 ease-in-out ${
                   idx === currentIndex
                     ? "relative opacity-100"

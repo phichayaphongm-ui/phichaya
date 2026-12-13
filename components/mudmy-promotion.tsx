@@ -25,6 +25,8 @@ export function MudmyPromotion() {
                             <img
                                 src="/images/promote.jpg"
                                 alt="Mudmy App Promotion"
+                                loading="lazy"
+                                decoding="async"
                                 className="w-full h-auto object-cover transform hover:scale-105 transition-transform duration-500"
                             />
                             {/* Decorative overlay */}

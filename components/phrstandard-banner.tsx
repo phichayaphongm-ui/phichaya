@@ -87,7 +87,9 @@ export function PhrstandardBanner() {
               <Link href="/phrstandard" className="block relative rounded-2xl overflow-hidden border border-white/25 shadow-2xl bg-slate-900">
                 <img
                   src="/PHRStandard/PHRSTANDARD.jpg"
-                  alt="PHR-DMS ระบบควบคุมเอกสาร ISO อัจฉริยะ"
+                  alt={isEn ? "PHR-DMS Smart ISO Document Control" : "PHR-DMS ระบบควบคุมเอกสาร ISO อัจฉริยะ"}
+                  loading="lazy"
+                  decoding="async"
                   className="w-full h-auto object-contain transition-transform duration-500 hover:scale-[1.03]"
                 />
               </Link>

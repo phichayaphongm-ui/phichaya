@@ -91,6 +91,8 @@ export function PhrstayBanner() {
                 <img
                   src="/PHRStay/phr-stay-banner.jpg"
                   alt="PHR-Stay ระบบบริหารจัดการห้องพักและโรงแรมอัจฉริยะ"
+                  loading="lazy"
+                  decoding="async"
                   className="w-full h-auto object-contain transition-transform duration-500 hover:scale-[1.03]"
                 />
               </Link>
