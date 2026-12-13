@@ -165,7 +165,7 @@ export function PhrlearnContent() {
             <div className="lg:col-span-5">
               <div className="relative rounded-3xl overflow-hidden shadow-2xl border border-white/20 bg-slate-900">
                 <img
-                  src="/Phrlearn/banner/banner1.jpeg"
+                  src="/Phrlearn/banner/banner1.jpg"
                   alt="PHR-LEARN Platform Preview"
                   className="w-full h-auto object-cover"
                 />
@@ -190,7 +190,7 @@ export function PhrlearnContent() {
           </div>
           <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
             {[
-              { src: "/Phrlearn/banner/banner1.jpeg", alt: "PHR-LEARN Showcase 1" },
+              { src: "/Phrlearn/banner/banner1.jpg", alt: "PHR-LEARN Showcase 1" },
               { src: "/Phrlearn/banner/banner2.jpg", alt: "PHR-LEARN Showcase 2" },
               { src: "/Phrlearn/banner/banner3.jpg", alt: "PHR-LEARN Showcase 3" },
             ].map((item) => (

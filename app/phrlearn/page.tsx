@@ -35,7 +35,7 @@ export const metadata: Metadata = {
     type: "website",
     images: [
       {
-        url: "/Phrlearn/banner/banner1.jpeg",
+        url: "/Phrlearn/banner/banner1.jpg",
         width: 1200,
         height: 630,
         alt: "PHR-LEARN แพลตฟอร์มการเรียนรู้และพัฒนาบุคลากร",
@@ -47,7 +47,7 @@ export const metadata: Metadata = {
     title: "PHR-LEARN | แพลตฟอร์มเรียนรู้และพัฒนาบุคลากรสำหรับองค์กร",
     description:
       "ทดลองใช้งาน PHR-LEARN ฟรี ระบบพัฒนาทักษะและบริหารการเรียนรู้สำหรับ HR ยุคใหม่",
-    images: ["/Phrlearn/banner/banner1.jpeg"],
+    images: ["/Phrlearn/banner/banner1.jpg"],
   },
 };
 

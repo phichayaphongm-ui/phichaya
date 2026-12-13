@@ -7,7 +7,7 @@ import { useLanguage } from "@/lib/i18n-context";
 
 const BANNER_IMAGES = [
   {
-    src: "/Phrlearn/banner/banner1.jpeg",
+    src: "/Phrlearn/banner/banner1.jpg",
     alt: "PHR-LEARN แพลตฟอร์มการเรียนรู้และพัฒนาบุคลากรยุคใหม่",
   },
   {
