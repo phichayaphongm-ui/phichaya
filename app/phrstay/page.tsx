@@ -34,7 +34,7 @@ export const metadata: Metadata = {
     type: "website",
     images: [
       {
-        url: "/PHRStay/PHR-Stay Smart Hotel Management.jpg",
+        url: "/PHRStay/phr-stay-banner.jpg",
         width: 1024,
         height: 1024,
         alt: "PHR-Stay ระบบบริหารจัดการห้องพักและโรงแรมอัจฉริยะ",
@@ -46,7 +46,7 @@ export const metadata: Metadata = {
     title: "PHR-Stay | ระบบบริหารจัดการห้องพักและโรงแรมอัจฉริยะ",
     description:
       "โปรแกรมจัดการโรงแรมและห้องพักครบวงจร ใช้งานง่าย ลดงานเอกสาร ทดลองใช้โปรแกรมฟรี",
-    images: ["/PHRStay/PHR-Stay Smart Hotel Management.jpg"],
+    images: ["/PHRStay/phr-stay-banner.jpg"],
   },
 };
 

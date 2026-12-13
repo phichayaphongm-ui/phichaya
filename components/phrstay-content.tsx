@@ -167,7 +167,7 @@ export function PhrstayContent() {
             <div className="lg:col-span-5 flex justify-center">
               <div className="relative w-full max-w-[380px] rounded-3xl overflow-hidden shadow-2xl border border-white/20 bg-slate-900">
                 <img
-                  src="/PHRStay/PHR-Stay Smart Hotel Management.jpg"
+                  src="/PHRStay/phr-stay-banner.jpg"
                   alt="PHR-Stay Smart Hotel Management"
                   className="w-full h-auto object-contain"
                 />

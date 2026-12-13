@@ -89,7 +89,7 @@ export function PhrstayBanner() {
                 className="block relative rounded-2xl overflow-hidden border border-white/25 shadow-2xl bg-slate-900"
               >
                 <img
-                  src="/PHRStay/PHR-Stay Smart Hotel Management.jpg"
+                  src="/PHRStay/phr-stay-banner.jpg"
                   alt="PHR-Stay ระบบบริหารจัดการห้องพักและโรงแรมอัจฉริยะ"
                   className="w-full h-auto object-contain transition-transform duration-500 hover:scale-[1.03]"
                 />
