@@ -21,7 +21,7 @@ export function HeroSection() {
   return (
     <section
       id="home"
-      className="relative min-h-[95vh] lg:min-h-[90vh] overflow-hidden bg-white flex items-center"
+      className="relative min-h-[95vh] lg:min-h-[90vh] overflow-hidden bg-white flex items-center pt-24 sm:pt-28 pb-12"
     >
       {/* Background Video — right side */}
       <div className="absolute inset-0">

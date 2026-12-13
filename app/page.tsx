@@ -1,6 +1,10 @@
 import { Navigation } from "@/components/navigation";
 import { HeroSection } from "@/components/hero-section";
 import { PromotionBanner } from "@/components/promotion-banner";
+import { PhroneBanner } from "@/components/phrone-banner";
+import { PhrlearnBanner } from "@/components/phrlearn-banner";
+import { PhrstandardBanner } from "@/components/phrstandard-banner";
+import { PhrstayBanner } from "@/components/phrstay-banner";
 import { MudmyPromotion } from "@/components/mudmy-promotion";
 import { ServicesSection } from "@/components/services-section";
 import { PortfolioSection } from "@/components/portfolio-section";
@@ -38,8 +42,12 @@ export default function Page() {
     <main>
       <Navigation />
       <HeroSection />
-      <PromotionBanner />
+      <PhroneBanner />
+      <PhrlearnBanner />
+      <PhrstandardBanner />
+      <PhrstayBanner />
       <MudmyPromotion />
+      <PromotionBanner />
       <ServicesSection />
       <PortfolioSection />
       <WhyChooseUs />

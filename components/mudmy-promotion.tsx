@@ -20,7 +20,7 @@ export function MudmyPromotion() {
                 <div className="flex flex-col lg:flex-row items-center gap-12 lg:gap-20">
 
                     {/* Image Side */}
-                    <div className="relative flex-none w-full lg:w-1/2">
+                    <div className="relative flex-none w-full max-w-[300px] sm:max-w-[340px] lg:max-w-[380px] mx-auto">
                         <div className="relative rounded-3xl overflow-hidden shadow-2xl border-4 border-white/50 backdrop-blur-sm">
                             <img
                                 src="/images/promote.jpg"
